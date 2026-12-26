@@ -6,6 +6,7 @@
 }
 /* Navbar Styling */
 .navbar {
+    position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -61,18 +62,19 @@
         display: block;
     }
     .nav-links {
-        display: none;
-        flex-direction: column;
-        position: absolute;
-        top: 70px;
-        left: 0;
-        right: 0;
-        background-color: #333;
-        width: 100%;
-        text-align: center;
-        align-items: center;
-        gap: 22px;
-        padding: 25px 0;
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #333;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    gap: 22px;
+    padding: 25px 0;
+    z-index: 10;
     }
     #menu-toggle:checked ~ .nav-links {
         display: flex;
