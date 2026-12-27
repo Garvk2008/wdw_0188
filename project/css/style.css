@@ -1,0 +1,283 @@
+
+/* 1. Basic CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7f2;
+    color: #333;
+}
+
+
+/* 2. Header and Navigation */
+
+header {
+    background-color: #17452c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: #f9d84a;
+    font-size: 30px;
+}
+
+header p {
+    margin: 8px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    background-color: #f9d84a;
+    color: #17452c;
+}
+
+
+/* 3. Common Section Styling */
+
+section {
+    padding: 30px 5%;
+    margin: 15px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #17452c;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* 4. Home Section */
+
+#home {
+    text-align: center;
+    background-color: #eaf4e8;
+}
+
+#home p {
+    margin: 15px;
+    line-height: 1.6;
+}
+
+#home img {
+    width: 80%;
+    max-width: 600px;
+    margin: 15px auto;
+}
+
+#home a {
+    display: inline-block;
+    background-color: #17452c;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+
+
+/* 5. Category Section - Flexbox */
+
+.category-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.category {
+    width: 200px;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.category img {
+    width: 100%;
+    height: 120px;
+}
+
+.category h3 {
+    color: #17452c;
+    margin-top: 10px;
+}
+
+
+/* 6. Product Section - CSS Grid */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product {
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.product img {
+    width: 100%;
+    height: 120px;
+}
+
+.product h3 {
+    color: #17452c;
+    margin: 8px;
+}
+
+.product p {
+    color: #777;
+}
+
+
+/* 7. Special Offers */
+
+#offers {
+    background-color: #fff8dc;
+}
+
+#offers ul {
+    margin-left: 30px;
+    line-height: 2;
+}
+
+#offers h3 {
+    text-align: center;
+    color: #17452c;
+    margin-top: 15px;
+}
+
+
+/* 8. Delivery Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+caption {
+    padding: 10px;
+    font-weight: bold;
+}
+
+th {
+    background-color: #17452c;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+
+/* 9. Contact Form */
+
+form {
+    max-width: 450px;
+    margin: auto;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background-color: #17452c;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* 10. Footer */
+
+footer {
+    background-color: #17452c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #f9d84a;
+}
+
+
+/* 11. Responsive Design - Tablet */
+
+@media screen and (max-width: 768px) {
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category {
+        width: 40%;
+    }
+
+}
+
+
+/* 12. Responsive Design - Mobile */
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category {
+        width: 100%;
+    }
+
+    section {
+        padding: 20px 15px;
+    }
+
+}
