@@ -1,5 +1,4 @@
 /* main body */
-
 body {
     margin: 20px 2%;
     border: 2px solid black;
@@ -7,10 +6,6 @@ body {
     min-height: 160px;
     font-family: "Times New Roman", serif;
 }
-
-
-
-
 header {
     display: block;
     background-color: lightgray;
